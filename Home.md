@@ -1,12 +1,12 @@
 # Azure-ARIS / ARISonAzure
-Installation of AIRS on Azure VMs
-Scripts and information known good as of 2023-05-14
+Installation of AIRS on Azure VMs.  
+Scripts and information known good as of 2023-05-17.   
 
 Welcome to the GitHub repository for ARIS on Azure VM Scripts dedicated to setting up and installing ARIS by SoftwareAG! This collection of scripts aims to streamline and automate the deployment process, allowing you to quickly and effortlessly configure Azure virtual machines (VMs) to host ARIS, a powerful business process analysis and management software.
 
 ARIS, developed by SoftwareAG, offers comprehensive tools and functionalities for modeling, analyzing, and optimizing business processes, enabling organizations to improve efficiency, streamline operations, and drive digital transformation. With these Azure VM scripts, you can easily provision the required infrastructure on Microsoft Azure, automate the installation of ARIS, and customize the environment to suit your specific needs.
 
-**Disclaimer:**
+### **Disclaimer:**
 Please note that the scripts and instructions provided in this GitHub repository are based on my personal experience and understanding. Your specific setup, configuration, and requirements may differ, and it is essential to exercise caution and validate the information provided in this repository against the official documentation and guidelines provided by SoftwareAG.
 
 I take no responsibility for any issues, errors, or damages that may occur during the deployment or usage of these scripts. It is your responsibility to thoroughly review and test the scripts, adapt them to your environment, and ensure compatibility with your Azure setup and ARIS deployment.
@@ -19,33 +19,33 @@ By utilizing the scripts and instructions provided in this repository, you ackno
 
 Remember to test and validate any changes in a non-production environment before implementing them in a production setting.
 
-**Prerequisites:**
+## **Prerequisites:**
 - Azure Account (https://azure.microsoft.com/en-us/free/)
 - Azure Cloud Shell (https://learn.microsoft.com/en-us/azure/cloud-shell/overview)
 - Sure there is more...
 
-**Azure Infrastructure Steps**
+## **Azure Infrastructure Steps**
 1. Start a new Powershell / Cloud Shell Session
 
 2. Edit/Save variable values in all the *.ps1 scripts
 
 3. Run 1-Setup Core.ps1  
-This will create the RGs, NSGs, the VNets. 
+This will create the RG, NSG and the VNet. 
 
 4. Run 2-Create App Linux VM.ps1  
 This will create the Linux box that will be hosting ARIS.
 
 5. Run 3-SQL Windows VM.ps1  
-This will create the MS SQL Server VM that will be hosting the ARIS database.
+This will create the MS SQL Server VM that will be hosting the ARIS database.   
+_Todo: Use Azure SQL instead._
 
 6. Run 4-Create Windows Setup VM.ps1.  
-This will create the temporary Windows machine needed to run the ARIS install. You will eventually be able to delete this, but it is required to be on the same network as the App VM for the setup process.
+This will create a temporary Windows machine needed to run the ARIS install. You will eventually be able to delete this, but it is required to be on the same network as the App VM for the setup process.
 
 7. Optional: Run 10a-Enable VM Auto Shutdown.ps1  
 This will automatically shut down the machines daily at the defined time (used to save $ if running in dev/test).  
 
-
-**Windows VM Steps**  
+## **Windows VM Steps**  
 These steps are intended to be ran on the Windows Setup VM created above. 
 
 1. RDP to the Windows Setup VM (ARISsetup-vm) using the Public IP address.
@@ -68,16 +68,17 @@ This will enable mixed mode authentication on the SQL Server, enable the SA user
 
 7. Complete ARIS install: https://github.com/BlargoKRM/Azure-ARIS/wiki/ARIS-Setup-Options-Used   
 
-
 8. SSH into the ARISvm (See script 10b-Connect to App Linux VM.ps1)    
-Run command: **acc10.sh -h localhost -pwd g3h31m -u Clous**   
-At the prompt: ACC+ localhost> **list**   
+Run command: `acc10.sh -h localhost -pwd g3h31m -u Clous`   
+At the prompt: ACC+ localhost> `list`   
 All services should be **STARTED**   
-
+&nbsp;<img width="500" alt="image" src="https://github.com/BlargoKRM/Azure-ARIS/assets/28100515/026b9283-d901-4e4c-8aa9-2d80f98c0713">
+ 
 9. Open up the web browser on the Setup VM and connect to http://ARISapp-vm:1080 or https://ARISapp-vm:1443   
-If it doesn't connect, you may need to issue a reboot on the ARISapp-vm (then wait 15 min after reboot for services to be STARTED)
+If it doesn't connect, you may need to issue a reboot on the ARISapp-vm (then wait 15 min after reboot for services to be STARTED)  
+&nbsp;&nbsp;<img width="500" alt="image" src="https://github.com/BlargoKRM/Azure-ARIS/assets/28100515/24d32126-deeb-4832-b4c7-8f04a3e634ae">
 
-**Additional Best Practices**
+## **Additional Best Practices**
 
 * Edit the NSG in the Azure Portal - Set Source IPs for SSH/SQL/RDP to your Public IP (whatismyip.com).  
 The default NSG created allows access to RDP, SSH, SQL for the entire internet. Restrict this to only needed IPs.
