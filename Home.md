@@ -66,29 +66,8 @@ This will expand the home side, install fonts for ARIS, copy the RPMs from the s
 6. Run C-Setup Database.ps1  
 This will enable mixed mode authentication on the SQL Server, enable the SA user, update the ARIS EVNV.bat file and run the DB installs. At the end, it'll kick off the ARIS setup.exe. Note: The setup.exe is started with the NO_VALIDATION parameter due to a technical issue with the setup (Support Ticket #zzzzzz).    
 
-7. Complete ARIS install:   
-- Install ARIS Server on Remote Computer: **ARISapp-vm**
-- Select Desired ARIS Products
-- Specify External IP - Leave defaults; change later after local testing first
-- Change ARIS Agent User Credentials - Leave defaults; change later after local testing first
-- Specify Port Number - Leave defaults; change later after local testing first
-- Select Desired Required Memory Option - This documentation built with Medium option
-- Import License - Leave defaults; change later after local testing first
-- Select **Microsoft SQL Database** Management System
-- Select JDBC Driver - Locate **C:\SetupTools\sqljdbc_12.2\enu\mssql-jdbc-12.2.0.jre11.jar**
-- SQL Database Parameters:
-   -   Server: **ARISsql-vm**
-   -   Port: **1433**
-   -   Database Name: **ARIS10DB**
-   -   Application User: **ARIS10**
-   -   Password: ***ARIS!1dm9n#**
-- Specify Schema Names:
-   -   Master: **ARIS_MASTER**
-   -   Default: **ARIS_DEFAULT**
--  SQL Connection URL: Leave deaults
--  Specify Mail Server Connection: **Uncheck** Enable Mail Processing (unless you know SMTP settings)
--  Specify Server Connection: Leave defaults
--  Select Start Mode: Start Automatically
+7. Complete ARIS install: https://github.com/BlargoKRM/Azure-ARIS/wiki/ARIS-Setup-Options-Used   
+
 
 8. SSH into the ARISvm (See script 10b-Connect to App Linux VM.ps1)    
 Run command: **acc10.sh -h localhost -pwd g3h31m -u Clous**   
