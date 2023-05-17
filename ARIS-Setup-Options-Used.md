@@ -1,4 +1,6 @@
-There were the options used for the manual install of ARIS on the Windows VM using setup.exe without the silent install:
+There were the options used for the manual install of ARIS on the Windows VM using setup.exe (without the silent install):
+
+`...\Windows setup\ARIS_Server\setup.exe NO_VALIDATION`
 
 - Install ARIS Server on Remote Computer: **ARISapp-vm**
 - Select Desired ARIS Products
