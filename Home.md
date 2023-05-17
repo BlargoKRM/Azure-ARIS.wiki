@@ -29,20 +29,20 @@ Remember to test and validate any changes in a non-production environment before
 
 2. Edit/Save variable values in all the *.ps1 scripts
 
-3. Run 1-Setup Core.ps1  
+3. Run [1-Setup Core.ps1](https://github.com/BlargoKRM/Azure-ARIS/blob/main/PowerShell/1-Setup%20Core.ps1)  
 This will create the RG, NSG and the VNet. 
 
-4. Run 2-Create App Linux VM.ps1  
+4. Run [2-Create App Linux VM.ps1](https://github.com/BlargoKRM/Azure-ARIS/blob/main/PowerShell/2-Create%20App%20Linux%20VM.ps1)  
 This will create the Linux box that will be hosting ARIS.
 
-5. Run 3-SQL Windows VM.ps1  
+5. Run [3-Create SQL Windows VM.ps1](https://github.com/BlargoKRM/Azure-ARIS/blob/main/PowerShell/3-Create%20SQL%20Windows%20VM.ps1)  
 This will create the MS SQL Server VM that will be hosting the ARIS database.   
 _Todo: Use Azure SQL instead._
 
-6. Run 4-Create Windows Setup VM.ps1.  
+6. Run [4-Create Windows Setup VM.ps1](https://github.com/BlargoKRM/Azure-ARIS/blob/main/PowerShell/4-Create%20Windows%20Setup%20VM.ps1)    
 This will create a temporary Windows machine needed to run the ARIS install. You will eventually be able to delete this, but it is required to be on the same network as the App VM for the setup process.
 
-7. Optional: Run 10a-Enable VM Auto Shutdown.ps1  
+7. Optional: Run [10a-Enable VM Auto Shutdown.ps1](https://github.com/BlargoKRM/Azure-ARIS/blob/main/PowerShell/10a-Enable%20VM%20Auto%20Shutdown.ps1)  
 This will automatically shut down the machines daily at the defined time (used to save $ if running in dev/test).  
 
 ## **Windows VM Steps**  
