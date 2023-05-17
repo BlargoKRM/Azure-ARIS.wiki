@@ -22,6 +22,7 @@ Remember to test and validate any changes in a non-production environment before
 - Azure Account (https://azure.microsoft.com/en-us/free/)
 - Azure Cloud Shell (https://learn.microsoft.com/en-us/azure/cloud-shell/overview)
 - Name of your [Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/quick-create-portal) 
+- Name of your [Azure Region](https://gist.github.com/ausfestivus/04e55c7d80229069bf3bc75870630ec8)
 - Sure there is more...
 
 ## **Azure Infrastructure Steps**
