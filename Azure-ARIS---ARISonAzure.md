@@ -1,5 +1,4 @@
-# Azure-ARIS / ARISonAzure
-Installation of AIRS on Azure VMs.  
+Installation of AIRS on Azure VMs  
 Scripts and information known good as of 2023-05-17.   
 
 Welcome to the GitHub repository for ARIS on Azure VM Scripts dedicated to setting up and installing ARIS by SoftwareAG! This collection of scripts aims to streamline and automate the deployment process, allowing you to quickly and effortlessly configure Azure virtual machines (VMs) to host ARIS, a powerful business process analysis and management software.
