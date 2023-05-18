@@ -14,7 +14,7 @@ The initial scripts to create the VMs and only configure ARIS for local network 
 
 2. Connect to the ARISapp-vm and run the following commands to configure the URL (replacing values as needed):   
 At the [arismaster@ARISapp-vm ~] prompt:   
-`sudo'  
+`sudo`  
 'iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 1080`  
 `iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 1443`  
 `iptables-save > /etc/sysconfig/iptables`  
