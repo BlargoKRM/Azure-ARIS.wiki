@@ -29,7 +29,7 @@
 2. Edit/Save the settings:
 - Enable single sign on: **Checked**
 - Binding: **Redirect**
-- Identity provider ID: **Directory (tenant) ID ** (for example: e107a1de-b4c7-4204-ba3e-7b71f4ac9906)
+- Identity provider ID: **https://sts.windows.net**/**Directory (tenant) ID ** (for example: https://sts.windows.net/e107a1de-b4c7-4204-ba3e-7b71f4ac9906)
 - Service provider ID: **Application (client) ID** (for example: 2fae65de-432e-40fd-a1f1-50546be8a11f)
 - Single sign-on URL: **SAML-P sign-on endpoint** (for example: https://login.microsoftonline.us/e107a1de-b4c7-4204-ba3e-7b71f4ac9906/saml2)
 &nbsp;   
