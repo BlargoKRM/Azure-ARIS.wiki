@@ -13,6 +13,12 @@ Please note that my personal usage of these scripts was driven by budget constra
 
 It is crucial to thoroughly test and validate the scripts in a non-production environment before implementing them in a production setting. Additionally, regularly referring to the official documentation and staying updated with the latest releases and best practices is highly recommended to align your deployment with the most current guidelines.
 
+## **Setup Order**
+1. https://github.com/BlargoKRM/Azure-ARIS/wiki/Configure-Azure-&-Install-ARIS
+2. https://github.com/BlargoKRM/Azure-ARIS/wiki/Configure-Web-Access
+3. https://github.com/BlargoKRM/Azure-ARIS/wiki/Configure-SSL-Certificate
+4. https://github.com/BlargoKRM/Azure-ARIS/wiki/Configure-SMTP-Server
+
 ## **Disclaimer**
 I take no responsibility for any issues, errors, or damages that may occur during the deployment or usage of these scripts. It is your responsibility to thoroughly review and test the scripts, adapt them to your environment, and ensure compatibility with your Azure setup and ARIS deployment.
 
