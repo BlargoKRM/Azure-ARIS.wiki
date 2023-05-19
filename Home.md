@@ -14,16 +14,10 @@ Please note that my personal usage of these scripts was driven by budget constra
 It is crucial to thoroughly test and validate the scripts in a non-production environment before implementing them in a production setting. Additionally, regularly referring to the official documentation and staying updated with the latest releases and best practices is highly recommended to align your deployment with the most current guidelines.
 
 ## **Disclaimer**
-Please note that the scripts and instructions provided in this GitHub repository are based on my personal experience and understanding. Your specific setup, configuration, and requirements may differ, and it is essential to exercise caution and validate the information provided in this repository against the official documentation and guidelines provided by SoftwareAG.
-
 I take no responsibility for any issues, errors, or damages that may occur during the deployment or usage of these scripts. It is your responsibility to thoroughly review and test the scripts, adapt them to your environment, and ensure compatibility with your Azure setup and ARIS deployment.
-
-I strongly recommend referencing the official SoftwareAG documentation and seeking their support or guidance for any specific technical or operational questions related to ARIS. Their documentation provides comprehensive information and best practices to ensure a successful deployment and operation of ARIS.
-
-Please be aware that Azure services and features may change over time, and it is important to stay updated with the latest Azure documentation and announcements to ensure compatibility and adherence to current best practices.
 
 By utilizing the scripts and instructions provided in this repository, you acknowledge and agree to the above disclaimers, and you accept full responsibility for the usage, configuration, and outcomes of your ARIS deployment on Azure.
 
 Remember to test and validate any changes in a non-production environment before implementing them in a production setting.
 
-_And yes... most all of this text was generated from ChatGPT._
+_And yes... most all of this text was generated with the assistance of ChatGPT._
