@@ -1,5 +1,6 @@
 _Scripts and information known good as of 2023-05-17_   
 
+## **Background**
 Welcome to my repository for ARIS on Azure VM Scripts dedicated to setting up and installing ARIS by SoftwareAG in an Azure environment. This collection of scripts aims to streamline and automate the deployment process, allowing you to quickly and effortlessly configure Azure virtual machines (VMs) to host ARIS, a powerful business process analysis and management software.
 
 ARIS, developed by SoftwareAG, offers comprehensive tools and functionalities for modeling, analyzing, and optimizing business processes, enabling organizations to improve efficiency, streamline operations, and drive digital transformation. With these Azure VM scripts, you can easily provision the required infrastructure on Microsoft Azure, automate the installation of ARIS, and customize the environment to suit your specific needs.
