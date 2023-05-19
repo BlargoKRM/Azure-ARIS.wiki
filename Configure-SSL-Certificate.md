@@ -39,4 +39,4 @@ Once again, not sure why I had to do this; Couldn't get anything else to work un
 If needed, view the error log for info on why loadbalancer doesn't start  
 `cat /home/ARIS10/cloudagent/work/work_loadbalancer_m/httpd/logs/error.log`  
 
-You should now be able to access https://aristest.mydomain.com/ !
+You should now be able to access https://aristest.mydomain.com/
