@@ -1,5 +1,6 @@
 ### Prerequisites
 
+* [Configure Web Access](https://github.com/BlargoKRM/Azure-ARIS/wiki/Configure-Web-Access) Completed
 * SSL Certificate for your domain (aristest.mydomain.com) - I got a free 90 day one from [ZeroSSL](https://zerossl.com/)  
 * SSH access into ARISapp-vm (See [10b-Connect to App Linux VM.ps1](https://github.com/BlargoKRM/Azure-ARIS/blob/main/PowerShell/10b-Connect%20to%20App%20Linux%20VM.ps1))
 
