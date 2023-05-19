@@ -1,4 +1,4 @@
-We have an Azure AD domain and wanted to connect ARIS to it and use SSO.
+We have an Azure AD domain and wanted to connect ARIS to it for user administration. 
 
 ### Prerequisites
 
