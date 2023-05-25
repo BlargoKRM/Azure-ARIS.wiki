@@ -45,3 +45,6 @@
 2. Access your ARIS url (https://aristest.mydomain.com)
 3. You should be prompted with the Microsoft Login
 4. Login success!
+
+### Note
+- Have an oops and the SSO fails and you can't get back in? Try https://aristest.mydomain.com/?skipsso=true
