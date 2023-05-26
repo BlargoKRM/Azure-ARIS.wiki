@@ -17,6 +17,7 @@ _We need to copy them up to the server and then compress them into one file (ex:
 
 4. Create the zip file:  
 `zip certs.zip private.key server.crt`  
+`chmod 777 certs.zip`
 
 5. Move the file to the ARIS10 folder  
 Once again, not sure why I had to do this; Couldn't get anything else to work unless it was in this folder  
