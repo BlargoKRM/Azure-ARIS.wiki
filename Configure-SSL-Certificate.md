@@ -9,8 +9,8 @@
 _We need to copy them up to the server and then compress them into one file (ex: certs.zip) No matter what I tried on my local PC, couldn't get ARIS to read the file correctly I found that by compressing them on the server, things were great. Dunno!_
 
 2. Copy files to server:   
-`scp -i $KeyFile.FullName "private.key" arismaster@aristest.mydomain.com:/home/arismaster`  
-`scp -i $KeyFile.FullName "server.crt" arismaster@aristest.mydomain.com:/home/arismaster`  
+`scp -i "$KeyFile" "private.key" arismaster@aristest.mydomain.com:/home/arismaster`  
+`scp -i "$KeyFile" "server.crt" arismaster@aristest.mydomain.com:/home/arismaster`  
 
 3. Connect to server:  
 `ssh -i $KeyFile.FullName $VMUser@$AppIP`  
